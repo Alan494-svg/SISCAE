@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema SISCAE Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 style="text-align: center;">Sistema SISCAE</h1>
+
+        <div class="card">
+            <h3>Cadastrar Aluno</h3>
+            <input type="text" id="nomeAluno" placeholder="Nome do Aluno">
+            <button onclick="cadastrarAluno()">Cadastrar</button>
+        </div>
+
+        <div class="card">
+            <h3>Registrar Dados</h3>
+            <select id="selectAlunos">
+                <option value="">Selecione um aluno</option>
+            </select>
+            <input type="number" id="valorEntrada" placeholder="Nota ou Frequência" step="0.1">
+            <div class="actions">
+                <button onclick="registrarNota()">Lançar Nota</button>
+                <button onclick="registrarFrequencia()" class="btn-freq">Lançar Frequência</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Boletim Geral</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Notas</th>
+                        <th>Média</th>
+                        <th>Frequência</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaBoletim">
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
